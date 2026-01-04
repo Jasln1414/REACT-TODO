@@ -1,0 +1,15 @@
+.btn-click {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #f0f0f0; /* Default color */
+  transition: background-color 0.3s ease;
+}
+
+.btn-click.active {
+  background-color: #4caf50; /* Active button color (green) */
+  color: white;
+}
